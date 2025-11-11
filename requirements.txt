@@ -1,0 +1,7 @@
+flas
+requests
+numpy
+pandas
+tensorflow
+scikit-learn
+python-telegram-bot
